@@ -1,0 +1,24 @@
+# WordPress core
+# wp-config.php
+# .htaccess
+# wp-content/uploads/
+# wp-content/upgrade/
+# wp-content/backups/
+# wp-content/cache/
+# wp-content/languages/
+# node_modules/
+# .DS_Store
+# .env
+
+wp-config.php
+.htaccess
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/backups/
+wp-content/cache/
+wp-content/languages/
+wp-content/themes/*-child/node_modules/
+wp-content/plugins/*/node_modules/
+*.log
+.DS_Store
+.env
